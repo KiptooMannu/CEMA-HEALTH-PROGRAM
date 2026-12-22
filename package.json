@@ -10,7 +10,7 @@
     "push": " drizzle-kit generate && tsx src/drizzle/migrate.ts"
   },
   "dependencies": {
-    "@hono/node-server": "^1.14.1",
+    "@hono/node-server": "^2.1.6",
     "@hono/prometheus": "^1.0.1",
     "@hono/zod-validator": "^0.2.2",
     "bcrypt": "^5.1.1",

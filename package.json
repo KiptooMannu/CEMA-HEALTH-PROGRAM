@@ -16,7 +16,7 @@
     "bcrypt": "^5.1.1",
     "bcryptjs": "^3.0.2",
     "dotenv": "^16.4.5",
-    "drizzle-orm": "^0.31.1",
+    "drizzle-orm": "^0.45.2",
     "hono": "^4.7.7",
     "jsonwebtoken": "^9.0.2",
     "nodemailer": "^6.9.14",

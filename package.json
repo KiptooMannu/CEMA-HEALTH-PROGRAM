@@ -19,7 +19,7 @@
     "drizzle-orm": "^0.31.1",
     "hono": "^4.7.7",
     "jsonwebtoken": "^9.0.2",
-    "nodemailer": "^6.9.14",
+    "nodemailer": "^10.1.4",
     "pg": "^8.15.5",
     "prom-client": "^15.1.2",
     "stripe": "^16.2.0",

@@ -10,13 +10,13 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.14.1
-        version: 1.14.1(hono@4.7.7)
+        version: 1.14.1(hono@4.13.26)
       '@hono/prometheus':
         specifier: ^1.0.1
-        version: 1.0.1(hono@4.7.7)(prom-client@15.1.3)
+        version: 1.0.1(hono@4.13.26)(prom-client@15.1.3)
       '@hono/zod-validator':
         specifier: ^0.2.2
-        version: 0.2.2(hono@4.7.7)(zod@3.24.3)
+        version: 0.2.2(hono@4.13.26)(zod@3.24.3)
       bcrypt:
         specifier: ^5.1.1
         version: 5.1.1
@@ -30,8 +30,8 @@ importers:
         specifier: ^0.31.1
         version: 0.31.4(@opentelemetry/api@1.9.0)(@types/pg@8.11.14)(@types/react@19.1.2)(pg@8.15.5)(react@19.1.0)
       hono:
-        specifier: ^4.7.7
-        version: 4.7.7
+        specifier: ^4.13.26
+        version: 4.13.26
       jsonwebtoken:
         specifier: ^9.0.2
         version: 9.0.2
@@ -873,8 +873,8 @@ packages:
     resolution: {integrity: sha512-0hJU9SCPvmMzIBdZFqNPXWa6dqh7WdH0cII9y+CyS8rG3nL48Bclra9HmKhVVUHyPWNH5Y7xDwAB7bfgSjkUMQ==}
     engines: {node: '>= 0.4'}
 
-  hono@4.7.7:
-    resolution: {integrity: sha512-2PCpQRbN87Crty8/L/7akZN3UyZIAopSoRxCwRbJgUuV1+MHNFHzYFxZTg4v/03cXUm+jce/qa2VSBZpKBm3Qw==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   https-proxy-agent@5.0.1:
@@ -1456,18 +1456,18 @@ snapshots:
   '@esbuild/win32-x64@0.25.3':
     optional: true
 
-  '@hono/node-server@1.14.1(hono@4.7.7)':
+  '@hono/node-server@1.14.1(hono@4.13.26)':
     dependencies:
-      hono: 4.7.7
+      hono: 4.13.26
 
-  '@hono/prometheus@1.0.1(hono@4.7.7)(prom-client@15.1.3)':
+  '@hono/prometheus@1.0.1(hono@4.13.26)(prom-client@15.1.3)':
     dependencies:
-      hono: 4.7.7
+      hono: 4.13.26
       prom-client: 15.1.3
 
-  '@hono/zod-validator@0.2.2(hono@4.7.7)(zod@3.24.3)':
+  '@hono/zod-validator@0.2.2(hono@4.13.26)(zod@3.24.3)':
     dependencies:
-      hono: 4.7.7
+      hono: 4.13.26
       zod: 3.24.3
 
   '@jridgewell/resolve-uri@3.1.2': {}
@@ -1803,7 +1803,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@4.7.7: {}
+  hono@4.13.26: {}
 
   https-proxy-agent@5.0.1:
     dependencies:
